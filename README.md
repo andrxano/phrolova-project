@@ -1,4 +1,4 @@
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IhM1g1bSB6A?si=rZd9EMvFkYb_zoNL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![Watch the video](https://img.youtube.com/vi/IhM1g1bSB6A/hqdefault.jpg)](https://youtu.be/IhM1g1bSB6A)
 
 # Phrolova · Reveries in the Crimson Beyond
 
