@@ -1,3 +1,5 @@
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IhM1g1bSB6A?si=rZd9EMvFkYb_zoNL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 # Phrolova · Reveries in the Crimson Beyond
 
 An unofficial fan website dedicated to **Phrolova** from *Wuthering Waves*. It is a single-page, atmospheric landing site with a full-screen artwork hero, drifting crimson petals, water ripples that follow the cursor, background music and an expanding five-panel menu.
