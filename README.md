@@ -1,6 +1,5 @@
-<p align="center">
 <div align="center">
-
+<p align="center">
 # Phrolova · Reveries in the Crimson Beyond
 
 An unofficial fan website dedicated to Phrolova.
