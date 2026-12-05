@@ -10,7 +10,7 @@ An unofficial fan website dedicated to Phrolova.
     <img src="https://img.youtube.com/vi/IhM1g1bSB6A/hqdefault.jpg" alt="Watch the video" width="480">
   </a>
 </p>
-An unofficial fan website dedicated to [Phrolova](https://wutheringwaves.fandom.com/wiki/Phrolova) from *Wuthering Waves*. It is a single-page, atmospheric landing site with a full-screen artwork hero, drifting crimson petals, water ripples that follow the cursor, background music and an expanding five-panel menu.
+An unofficial fan website dedicated to Phrolova from *Wuthering Waves*. It is a single-page, atmospheric landing site with a full-screen artwork hero, drifting crimson petals, water ripples that follow the cursor, background music and an expanding five-panel menu.
 
 > **Unofficial fan project.** Not affiliated with, endorsed by, or connected to Kuro Games. All characters, names and related properties belong to their respective owners.
 
