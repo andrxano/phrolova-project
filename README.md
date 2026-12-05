@@ -4,7 +4,7 @@
 
 An unofficial fan website dedicated to Phrolova.
 
-andrxano.github.io/phrolova-project/
+htpps://andrxano.github.io/phrolova-project/
 
 </div>
 <p align="center">
