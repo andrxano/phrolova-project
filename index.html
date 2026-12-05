@@ -45,12 +45,12 @@ border-left:1px solid rgba(255,255,255,.05);transition:flex .7s cubic-bezier(.2,
 .back:hover{color:var(--ink)}
 .mu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);right:18px;z-index:6;width:38px;height:38px;border-radius:50%;border:1px solid rgba(233,228,223,.4);background:rgba(7,11,20,.45);color:var(--ink);font-size:1.1rem;cursor:pointer;opacity:0;visibility:hidden;transition:.5s}
 .mu.on{opacity:1;visibility:visible}.mu.mute{color:var(--dim);text-decoration:line-through}.mu:hover{border-color:var(--red)}
-.vbox{position:absolute;right:7vw;bottom:calc(17vh + .6rem);width:clamp(250px,26vw,400px);z-index:3}
+.vbox{position:relative;width:clamp(250px,26vw,400px);margin-bottom:1.6rem;z-index:3}
 .vbox .vf{position:relative;aspect-ratio:16/9;border:1px solid rgba(217,183,122,.45);background:rgba(7,11,20,.6);box-shadow:0 0 30px rgba(0,0,0,.5)}
 .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vbox a{display:block;margin-top:.5rem;text-align:right;text-decoration:none;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.vbox a{display:block;margin-top:.5rem;text-align:left;text-decoration:none;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
 .vbox a:hover{color:var(--ink)}
-@media(max-width:700px){.vbox{right:50%;top:11vh;bottom:auto;transform:translateX(50%);width:78vw}}
+@media(max-width:700px){.vbox{width:78vw;margin-bottom:1.2rem}.vbox a{text-align:center}}
 .note{position:fixed;bottom:10px;right:14px;font-size:.65rem;color:var(--dim);letter-spacing:.15em;z-index:5}
 @media(min-width:701px){.p{clip-path:polygon(7% 0,100% 0,93% 100%,0 100%);margin-left:-3vw;border-left:0}.p:first-of-type{margin-left:0;clip-path:polygon(0 0,100% 0,93% 100%,0 100%)}.p:last-of-type{clip-path:polygon(7% 0,100% 0,100% 100%,0 100%)}}
 @media(max-width:700px){#menu{flex-direction:column}.p{border-left:0;border-top:1px solid rgba(255,255,255,.05);flex-direction:row;flex-wrap:wrap;align-content:center;gap:.6rem 1rem}
@@ -62,6 +62,7 @@ border-left:1px solid rgba(255,255,255,.05);transition:flex .7s cubic-bezier(.2,
 <canvas id="c"></canvas><div class="glow"></div>
 
 <section class="view" id="hero">
+  <div class="vbox"><div class="vf"><iframe id="vf" width="560" height="315" src="https://www.youtube.com/embed/IhM1g1bSB6A?si=p9zzXZG3MHTjbASB" data-src="https://www.youtube.com/embed/IhM1g1bSB6A?si=p9zzXZG3MHTjbASB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a href="https://youtu.be/IhM1g1bSB6A" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
   <div class="txt">
     <p class="poem">A song that never reached the shore<br>and a name the tide forgot</p>
     <p class="sub">Reveries in the Crimson Beyond</p>
@@ -69,7 +70,6 @@ border-left:1px solid rgba(255,255,255,.05);transition:flex .7s cubic-bezier(.2,
     <p class="from">A hymn for the unnamed shore</p>
   </div>
   <button class="enter" id="go">Begin the Overture</button>
-  <div class="vbox"><div class="vf"><iframe id="vf" width="560" height="315" src="https://www.youtube.com/embed/IhM1g1bSB6A?si=p9zzXZG3MHTjbASB" data-src="https://www.youtube.com/embed/IhM1g1bSB6A?si=p9zzXZG3MHTjbASB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a href="https://youtu.be/IhM1g1bSB6A" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
 </section>
 
 <section class="view off" id="menu">
