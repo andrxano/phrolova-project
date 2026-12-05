@@ -1,4 +1,12 @@
-[![Watch the video](https://img.youtube.com/vi/IhM1g1bSB6A/hqdefault.jpg)](https://youtu.be/IhM1g1bSB6A)
+<div align="center">
+
+# Phrolova · Reveries in the Crimson Beyond
+
+An unofficial fan website dedicated to Phrolova.
+
+**[▶ Live demo](https://username.github.io/nama-repo/)**
+
+</div>
 
 # Phrolova · Reveries in the Crimson Beyond
 
